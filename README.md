@@ -122,17 +122,6 @@ http://127.0.0.1:5000
 
 On the first run, Google will ask you to authorize Gmail access. A local `token.json` file will be generated for future sessions.
 
-### Optional: Apply Gmail Labels
-
-```bash
-python organiser.py
-```
-
-This scans unread emails, classifies them, and applies real Gmail labels in the format:
-
-```
-AI/<category>
-```
 
 ---
 
